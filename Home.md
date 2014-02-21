@@ -19,12 +19,13 @@ Example-query:<br>
   }
 }
 ```
+v0.1/stats?query={"match_all":{}}&stats={"field":"KS4_PASS_AC_AAT"}
 The equivalent for this on openedu is:<br>
-[https://openedu.tesobe.co.uk/stats?query=**{"match_all":{}}**&stats=**{"field":"KS4_PASS_AC_AAT"}**](https://openedu.tesobe.co.uk/stats?query={"match_all":{}}&stats={"field":"KS4_PASS_AC_AAT"})<br>
+[https://openedu.tesobe.co.uk/v0.1/stats?query=**{"match_all":{}}**&stats=**{"field":"KS4_PASS_AC_AAT"}**](https://openedu.tesobe.co.uk/v0.1/stats?query={"match_all":{}}&stats={"field":"KS4_PASS_AC_AAT"})<br>
 These parameters can be changed accordingly to the grammatical rules of elasticsearch.
 
 To give an overview of the fields in this database <br>
-[https://openedu.tesobe.co.uk/**structure**](https://openedu.tesobe.co.uk/structure)<br>
+[https://openedu.tesobe.co.uk/v0.1/**structure**](https://openedu.tesobe.co.uk/v0.1/structure)<br>
 will give back the structure of all the fields.<br>
 The NPDAlias references the field name for the queries.
 
