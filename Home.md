@@ -1,1 +1,1 @@
-Welcome to the OpenEDU wiki!
+So, OpenEDU is getting a Wiki now
