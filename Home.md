@@ -1,7 +1,9 @@
 # OpenEDU
 
 The OpenEDU project allows you to do statistical queries on the National Pupils Database - provided by the British Department of Education - using [statistical facets of elasticsearch](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/search-facets-statistical-facet.html).<br>
-For data security reasons no specific results but only statistical data will be returned.<br>
+For data privacy reasons, no row level results will be returned. <br>
+Only statistical queries are allowed.<br>
+Queries must select more than 10 rows else you will receive 204 No content found. This is to preserve privacy.<br>
 
 Example-query:<br>
 ```
