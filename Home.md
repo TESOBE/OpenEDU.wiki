@@ -63,7 +63,7 @@ Searching for the denormalized fields, added for better readability, gives back 
 [https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"**KS1_SCILIFPROT_$\_DENORM**":"Achieved Level 2"}}&stats={"field":"KS2_MATPOINTS"}]
 (https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"KS1_SCILIFPROT_$_DENORM":"Achieved Level 2"}}&stats={"field":"KS2\_MATPOINTS"})
 <br>
-That is, for a field FIELD_A that is populated with a coded value e.g. "E" we have added a field FIELD_A_$_DENORM which contains the value "Excellent".
+That is, for a field X that is populated with a coded value e.g. "E" we have added a field X_$_DENORM which contains the value "Excellent".
 <br>
 The denormalized values can be found in the CodeTable of the structure query.<br>
 <br>
