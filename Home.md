@@ -5,6 +5,8 @@ For data privacy reasons, no row level results will be returned. <br>
 Only statistical queries are allowed.<br>
 Queries must select more than 10 rows else you there will be no output displayed. This is to preserve privacy.<br><br>
 
+_For nicer viewing of the JSON markup in a browser, you may like to use a JSON viewer such as JSONView for Firefox._
+
 Example-query in elasticsearch notation:<br>
 ```
 {
@@ -46,7 +48,7 @@ On our index we have different datasets. When you do queries, you can either que
 To know the names of the elasticsearch types on our index, you can do the following API call:
 https://openedu.tesobe.co.uk/v0.1/esTypes
 
-To get the mapping types (string, integer or double) of a the various field, you can use the follwoing API call:<br>
+To get the ES types (think tables) and fields types you can use the following API call:<br>
 [https://openedu.tesobe.co.uk/v0.1/**mappings**]
 (https://openedu.tesobe.co.uk/v0.1/mappings)
 (for all the fields in the entire index)<br>
