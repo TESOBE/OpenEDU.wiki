@@ -26,7 +26,8 @@ This query is getting the statisical results (count, minumum, maximum, mean, sum
 The equivalent for this on openedu is:<br>
 [https://openedu.tesobe.co.uk/v0.1/stats?query=**{"match_all":{}}**&stats=**{"field":"KS2_KS2MATFG"}**]
 (https://openedu.tesobe.co.uk/v0.1/stats?query={"match_all":{}}&stats={"field":"KS2_KS2MATFG"})<br>
-These parameters can be changed accordingly to the grammatical rules of elasticsearch.
+
+These parameters can be changed according to the grammatical rules of elasticsearch.
 
 
 Examples:<br>
