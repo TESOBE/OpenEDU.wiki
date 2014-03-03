@@ -7,6 +7,9 @@ Queries must select more than 10 rows else you there will be no output displayed
 
 _For nicer viewing of the JSON markup in a browser, you may like to use a JSON viewer such as JSONView for Firefox._
 
+_Terms: _
+* An elastic search type (ES_TYPE) is a bit like a table. It contains fields that may be searched. 
+
 Example-query in elasticsearch notation:<br>
 ```
 {
@@ -45,9 +48,9 @@ The denormalized values can be found in the CodeTable of the structure query.
 <br>
 <br>
 Helpful queries:<br>
-On our index we have different datasets. When you do queries, you can either query over the entire index, or just over all the data in one dataset /elasticsearch type.
+On our index we have different ES types. When you do queries, you can either query over the entire index, or just over all the data in one elasticsearch type.
 
-Here are the elastic search types currently available:
+Here are the elastic search types (ES_TYPE_NAME) currently available:
 * KS1_2013_Census
 * KS2CandInd_2013_KS1_Census
 * KS3TA_2013_KS2_KS1_Census
@@ -58,12 +61,7 @@ For an up to date list, you can use the following API call:<br>
 _(**coming soon**)_<br>
 https://openedu.tesobe.co.uk/v0.1/esTypes
 
-
-
-
-
-
-To get the ES types (think tables) and fields types you can use the following API call:<br>
+To get the fields available in each ES_TYPE_NAME you can use the following API call:<br>
 [https://openedu.tesobe.co.uk/v0.1/**mappings**]
 (https://openedu.tesobe.co.uk/v0.1/mappings)
 (for all the fields in the entire index)<br>
