@@ -31,7 +31,7 @@ These parameters can be changed according to the grammatical rules of elasticsea
 
 
 Examples:<br>
-To take all the students, that have achieved level 2 at the a national curriculum for life and living processes in key stage 1, and then do a statistical query over thelevel of GPS test in keystage 2, the query would look like this:<br>
+To take all the students, that have achieved level 2 at the a national curriculum for life and living processes in key stage 1, and then do a statistical query over the level of GPS test in keystage 2, the query would look like this:<br>
 [https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"KS1_SCILIFPROT":2}}&stats={"field":"KS2_GPSFINE"}]
 (https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"KS1_SCILIFPROT":2}}&stats={"field":"KS2_GPSFINE"})
 <br><br>
@@ -58,7 +58,7 @@ To get the ES types (think tables) and fields types you can use the following AP
 (for the fields of a specific dataset/elasticsearch type, specify ES_TYPE_NAME)<br>
 <br>
 Statistical facets can only be made upon numeric fields. This API call will give you an overview over the numeric fields (i.e. integers and doubles):<br>
-_(not working yet, coming soon)_<br>
+_(**coming soon**)_<br>
 [https://openedu.tesobe.co.uk/v0.1/mappings/**numeric**]
 (https://openedu.tesobe.co.uk/v0.1/mappings/numeric)
 (for all the fields in the entire index)<br>
