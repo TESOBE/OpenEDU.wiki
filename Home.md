@@ -46,9 +46,22 @@ The denormalized values can be found in the CodeTable of the structure query.
 <br>
 Helpful queries:<br>
 On our index we have different datasets. When you do queries, you can either query over the entire index, or just over all the data in one dataset /elasticsearch type.
-To know the names of the elasticsearch types on our index, you can do the following API call:<br>
+
+Here are the elastic search types currently available:
+* KS1_2013_Census
+* KS2CandInd_2013_KS1_Census
+* KS3TA_2013_KS2_KS1_Census
+* KS4CandInd_2013_KS3_KS2_KS1_Census
+* KS5CandInd_2013_KS4_KS3_KS2_KS1_Census
+
+For an up to date list, you can use the following API call:<br>
 _(**coming soon**)_<br>
 https://openedu.tesobe.co.uk/v0.1/esTypes
+
+
+
+
+
 
 To get the ES types (think tables) and fields types you can use the following API call:<br>
 [https://openedu.tesobe.co.uk/v0.1/**mappings**]
