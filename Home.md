@@ -58,8 +58,7 @@ Here are the elastic search types (ES_TYPE_NAME) currently available:
 * KS5CandInd_2013_KS4_KS3_KS2_KS1_Census
 
 For an up to date list, you can use the following API call:<br>
-_(**coming soon**)_<br>
-https://openedu.tesobe.co.uk/v0.1/esTypes
+https://openedu.tesobe.co.uk/v0.1/types
 
 To get the fields available in each ES_TYPE_NAME you can use the following API call:<br>
 [https://openedu.tesobe.co.uk/v0.1/**mappings**]
