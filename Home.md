@@ -67,7 +67,7 @@ To get the fields available in each ES_TYPE_NAME you can use the following API c
 (for all the fields in the entire index)<br>
 [https://openedu.tesobe.co.uk/v0.1/**mappings/ES_TYPE_NAME**]
 (https://openedu.tesobe.co.uk/v0.1/mappings/ES_TYPE_NAME)
-(for the fields of a specific dataset/elasticsearch type, specify ES_TYPE_NAME)<br>
+(for the fields of a specific dataset/elasticsearch type, specify the name of the elasticsearch type you want to query)<br>
 <br>
 Statistical facets can only be made upon numeric fields. This API call will give you an overview over the numeric fields (i.e. integers and doubles):<br>
 _(**coming soon**)_<br>
