@@ -58,7 +58,8 @@ Here are the elastic search types (ES_TYPE_NAME) currently available:
 * KS5CandInd_2013_KS4_KS3_KS2_KS1_Census
 
 For an up to date list, you can use the following API call:<br>
-https://openedu.tesobe.co.uk/v0.1/types
+_(**coming soon**)_<br>
+https://openedu.tesobe.co.uk/v0.1/esTypes
 
 To get the fields available in each ES_TYPE_NAME you can use the following API call:<br>
 [https://openedu.tesobe.co.uk/v0.1/**mappings**]
@@ -70,9 +71,6 @@ To get the fields available in each ES_TYPE_NAME you can use the following API c
 <br>
 Statistical facets can only be made upon numeric fields. This API call will give you an overview over the numeric fields (i.e. integers and doubles):<br>
 _(**coming soon**)_<br>
-[https://openedu.tesobe.co.uk/v0.1/mappings/**numeric**]
-(https://openedu.tesobe.co.uk/v0.1/mappings/numeric)
-(for all the fields in the entire index)<br>
 [https://openedu.tesobe.co.uk/v0.1/mappings/**ES_TYPE/numeric**]
 (https://openedu.tesobe.co.uk/v0.1/mappings/ES_TYPE/numeric)
 (with the name of the elasticsearch type for which you want to get the mapping)<br>
