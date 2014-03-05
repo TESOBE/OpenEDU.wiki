@@ -71,9 +71,18 @@ To get the fields available in each ES_TYPE_NAME you can use the following API c
 <br>
 Statistical facets can only be made upon numeric fields. This API call will give you an overview over the numeric fields (i.e. integers and doubles):<br>
 _(**coming soon**)_<br>
-[https://openedu.tesobe.co.uk/v0.1/mappings/**ES_TYPE/numeric**]
+[https://openedu.tesobe.co.uk/v0.1/mappings/ES_TYPE/**numeric**]
 (https://openedu.tesobe.co.uk/v0.1/mappings/ES_TYPE/numeric)
 (with the name of the elasticsearch type for which you want to get the mapping)<br>
+<br>
+
+Also the statistical queries can be done only on certain elasticsearch types. <br>
+[https://openedu.tesobe.co.uk/v0.1/stats?**esType=KS2CandInd_2013_KS1_Census**&query={"match_all":{}}&stats={"field":"KS2_KS2MATFG"}]
+(https://openedu.tesobe.co.uk/v0.1/stats?esType=KS2CandInd_2013_KS1_Census&query={"match_all":{}}&stats={"field":"KS2_KS2MATFG"})<br>
+<br>
+Note that both, fields used in the query parameter and fields used in the stats parameter, have to be in this elasticsearch type.<br>
+If the field used in the stats parameter is not part of the searched type, this will lead to a "No mapping found for field [...]" error.<br>
+If the field used in the query parameter is not part of the searched type, the query will give back 0 results.<br>
 <br>
 
 To give detail information of the fields in this database <br>
