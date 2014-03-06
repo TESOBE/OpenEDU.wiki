@@ -5,9 +5,6 @@ For data privacy reasons, no row level results will be returned. <br>
 Only statistical queries are allowed.<br>
 Queries must select more than 10 rows. If your queries select less than 10 rows, now results will be returned. This is to preserve privacy.<br><br>
 
-# Service Status
-**Note! We are currently re-running a data upload. Service may be unavailable.** 
-
 # How to use it
 
 _For nicer viewing of the JSON markup in a browser, you may like to use a JSON viewer such as JSONView for Firefox._
@@ -24,28 +21,27 @@ Example-query in elasticsearch notation:<br>
   "facets": {
     "stats": {
       "statistical": 
-        {"field": "KS2_KS2MATFG"}
+        {"field": "KS4_ENGLISHBONUS"}
     }
   }
 }
 ```
 
-This query is getting the statisical results (count, minumum, maximum, mean, sum of squares, variance and standard deviation) over the KS2 maths point score of all pupils in the database.
+This query is getting the statisical results (count, minumum, maximum, mean, sum of squares, variance and standard deviation) over the KS4 english bonuses of all pupils in the database.
 The equivalent for this on openedu is:<br>
-[https://openedu.tesobe.co.uk/v0.1/stats?query=**{"match_all":{}}**&stats=**{"field":"KS2_KS2MATFG"}**]
-(https://openedu.tesobe.co.uk/v0.1/stats?query={"match_all":{}}&stats={"field":"KS2_KS2MATFG"})<br>
+[https://openedu.tesobe.co.uk/v0.1/stats?query=**{"match_all":{}}**&stats=**{"field":"KS4_ENGLISHBONUS"}**]
+(https://openedu.tesobe.co.uk/v0.1/stats?query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"})<br>
 
 These parameters can be changed according to the grammatical rules of elasticsearch.
 
 
 Examples:<br>
-To take all the students, that have achieved level 2 at the a national curriculum for life and living processes in key stage 1, and then do a statistical query over the level of GPS test in keystage 2, the query would look like this:<br>
-[https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"KS1_SCILIFPROT":2}}&stats={"field":"KS2_GPSFINE"}]
-(https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"KS1_SCILIFPROT":2}}&stats={"field":"KS2_GPSFINE"})
+[https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"KS4_PASS2SCIAAG":1}}&stats={"field":"KS4_B8VAPRED"}]
+(https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"KS4_PASS2SCIAAG":1}}&stats={"field":"KS4_B8VAPRED"})
 <br><br>
 Searching for the denormalized fields, added for better readability, gives back the same results:<br>
-[https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"**KS1_SCILIFPROT_$\_DENORM**":"Achieved Level 2"}}&stats={"field":"KS2_GPSFINE"}]
-(https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"KS1_SCILIFPROT_$_DENORM":"Achieved Level 2"}}&stats={"field":"KS2\_GPSFINE"})
+[https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"**KS4_PASS2SCIAAG_$\_DENORM**":"Yes"}}&stats={"field":"KS4_B8VAPRED"}]
+(https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"KS4_PASS2SCIAAG_$_DENORM":"Yes"}}&stats={"field":"KS4_B8VAPRED"})
 <br>
 That is, for a field X that is populated with a coded value e.g. "E" we have added a field X_$\_DENORM which contains the denormalised value "Excellent".
 <br>
@@ -82,8 +78,8 @@ _(**coming soon**)_<br>
 <br>
 
 Also the statistical queries can be done only on certain elasticsearch types. <br>
-[https://openedu.tesobe.co.uk/v0.1/stats?**esType=KS2CandInd_2013_KS1_Census**&query={"match_all":{}}&stats={"field":"KS2_KS2MATFG"}]
-(https://openedu.tesobe.co.uk/v0.1/stats?esType=KS2CandInd_2013_KS1_Census&query={"match_all":{}}&stats={"field":"KS2_KS2MATFG"})<br>
+[https://openedu.tesobe.co.uk/v0.1/stats?**esType=KS2CandInd_2013_KS1_Census**&query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"}]
+(https://openedu.tesobe.co.uk/v0.1/stats?esType=KS2CandInd_2013_KS1_Census&query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"})<br>
 <br>
 Note that both, fields used in the query parameter and fields used in the stats parameter, have to be in this elasticsearch type.<br>
 If the field used in the stats parameter is not part of the searched type, this will lead to a "No mapping found for field [...]" error.<br>
