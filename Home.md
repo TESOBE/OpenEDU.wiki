@@ -6,8 +6,9 @@ Only statistical queries are allowed.<br>
 Queries must select more than 10 rows else you there will be no output displayed. This is to preserve privacy.<br><br>
 
 # Service Status
-**We are currently re-running a data upload. Service may be unavailable.** 
+**Note! We are currently re-running a data upload. Service may be unavailable.** 
 
+# How to use it
 
 _For nicer viewing of the JSON markup in a browser, you may like to use a JSON viewer such as JSONView for Firefox._
 
