@@ -78,8 +78,8 @@ _(**coming soon**)_<br>
 <br>
 
 Also the statistical queries can be done only on certain elasticsearch types. <br>
-[https://openedu.tesobe.co.uk/v0.1/stats?**dataset=KS2CandInd_2013_KS1_Census**&query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"}]
-(https://openedu.tesobe.co.uk/v0.1/stats?dataset=KS2CandInd_2013_KS1_Census&query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"})<br>
+[https://openedu.tesobe.co.uk/v0.1/stats?**dataset=KS4CandInd_2013_KS3_KS2_KS1_Census**&query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"}]
+(https://openedu.tesobe.co.uk/v0.1/stats?dataset=KS4CandInd_2013_KS3_KS2_KS1_Census&query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"})<br>
 <br>
 Note that both, fields used in the query parameter and fields used in the stats parameter, have to be in this elasticsearch type.<br>
 If the field used in the stats parameter is not part of the searched type, this will lead to a "No mapping found for field [...]" error.<br>
