@@ -137,7 +137,7 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: https://openedu.tesobe.co.uk/v0.1/stats?**dataset=KS4CandInd_2013_KS3_KS2_KS1_Census**&query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"}
+URL: https://openedu.tesobe.co.uk/v0.1/stats?**esType=KS4CandInd_2013_KS3_KS2_KS1_Census**&query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"}
 
 Note that both, fields used in the query parameter and fields used in the stats parameter, have to be in this elasticsearch type.  
 If the field used in the stats parameter is not part of the searched type, this will lead to a "No mapping found for field [...]" error.  
