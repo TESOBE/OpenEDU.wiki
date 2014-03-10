@@ -58,7 +58,7 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: https://openedu.tesobe.co.uk/v0.1/stats?query=**{"match_all":{}}**&stats=**{"field":"KS4_ENGLISHBONUS"}
+URL: [https://openedu.tesobe.co.uk/v0.1/stats?query=**{"match_all":{}}**&stats=**{"field":"KS4_ENGLISHBONUS"}](https://openedu.tesobe.co.uk/v0.1/stats?query=**{"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"})
 
 These parameters can be changed according to the grammatical rules of Elastic Search.
 
@@ -68,7 +68,7 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"KS4_PASS2SCIAAG":1}}&stats={"field":"KS4_B8VAPRED"}
+URL: [https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"KS4_PASS2SCIAAG":1}}&stats={"field":"KS4_B8VAPRED"}](https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"KS4_PASS2SCIAAG":1}}&stats={"field":"KS4_B8VAPRED"})
 
 Searching for the denormalized fields, added for better readability, gives back the same results:
 
@@ -76,7 +76,7 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"**KS4_PASS2SCIAAG_$\_DENORM**":"Yes"}}&stats={"field":"KS4_B8VAPRED"}
+URL: [https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"**KS4_PASS2SCIAAG_$\_DENORM**":"Yes"}}&stats={"field":"KS4_B8VAPRED"}](https://openedu.tesobe.co.uk/v0.1/stats?query={"match":{"KS4_PASS2SCIAAG_$_DENORM":"Yes"}}&stats={"field":"KS4_B8VAPRED"})
 
 That is, for a field X that is populated with a coded value e.g. "E" we have added a field X_$\_DENORM which contains the denormalised value "Excellent".
 
@@ -99,7 +99,7 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: https://openedu.tesobe.co.uk/v0.1/esTypes
+URL: [https://openedu.tesobe.co.uk/v0.1/esTypes](https://openedu.tesobe.co.uk/v0.1/esTypes)
 
 #### Fields of the entire index
 
@@ -107,7 +107,7 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: https://openedu.tesobe.co.uk/v0.1/**mappings**
+URL: [https://openedu.tesobe.co.uk/v0.1/**mappings**](https://openedu.tesobe.co.uk/v0.1/mappings)
 
 #### Fields for the entire index in a specific ES TYPE
 
@@ -117,7 +117,7 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: https://openedu.tesobe.co.uk/v0.1/**mappings/ES_TYPE_NAME**
+URL: [https://openedu.tesobe.co.uk/v0.1/**mappings/ES_TYPE_NAME**](https://openedu.tesobe.co.uk/v0.1/mappings/ES_TYPE_NAME)
 
 #### Numeric Fields
 
@@ -128,7 +128,7 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: https://openedu.tesobe.co.uk/v0.1/mappings/ES_TYPE/**numeric**
+URL: [https://openedu.tesobe.co.uk/v0.1/mappings/ES_TYPE/**numeric**](https://openedu.tesobe.co.uk/v0.1/mappings/ES_TYPE/numeric)
 
 
 #### Statistical Queries
@@ -137,7 +137,7 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: https://openedu.tesobe.co.uk/v0.1/stats?**esType=KS4CandInd_2013_KS3_KS2_KS1_Census**&query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"}
+URL: [https://openedu.tesobe.co.uk/v0.1/stats?**esType=KS4CandInd_2013_KS3_KS2_KS1_Census**&query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"}](https://openedu.tesobe.co.uk/v0.1/stats?esType=KS4CandInd_2013_KS3_KS2_KS1_Census&query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"})
 
 Note that both, fields used in the query parameter and fields used in the stats parameter, have to be in this elasticsearch type.  
 If the field used in the stats parameter is not part of the searched type, this will lead to a "No mapping found for field [...]" error.  
@@ -150,7 +150,7 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: https://openedu.tesobe.co.uk/v0.1/**structure**
+URL: [https://openedu.tesobe.co.uk/v0.1/structure](https://openedu.tesobe.co.uk/v0.1/structure)
 
 will give back the structure of all the fields.  
 The NPDAlias references the field name for the queries.
