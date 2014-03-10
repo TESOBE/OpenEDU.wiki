@@ -25,7 +25,7 @@ Note: The key needs to be created manually by the admin, so you may find an erro
 
 3. **Add the key in the header**:
 For the following HTTP request examples you need to set the Authorization header with the value "Developer-key KEY".  
-Example: **Authorization: Developer-key 1af538baa9045a84c0e889f672baf83ff24"**
+Example: **Authorization: Developer-key 1af538baa9045a84c0e889f672baf83ff24**
 
 <span id="how-to"></span>
 # How to do queries:
