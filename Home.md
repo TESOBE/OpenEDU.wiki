@@ -21,7 +21,7 @@ your account.
 
 2. **Get the you key**:
 Once your account confirmed you should to the [api key page](https://openedu.tesobe.co.uk/my-api-key) to see your key.  
-Note: The key needs to be created manually by the admin, so you may found an error message.
+Note: The key needs to be created manually by the admin, so you may find an error message.
 
 3. **Add the key in the header**:
 For the following HTTP request examples you need to set the Authorization header with the value "Developer-key KEY".  
