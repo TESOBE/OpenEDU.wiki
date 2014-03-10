@@ -16,16 +16,16 @@ Queries must select more than 10 rows. If your queries select less than 10 rows,
 # Developer Key
 
 1. **Create an account**:
-First go to the [sign up page](https://openedu.tesobe.co.uk/user_mgt/sign_up) to create an account. You will receive an email with a link to confirm
-your account.
+First go to the [sign up page](https://openedu.tesobe.co.uk/user_mgt/sign_up) to create an account. You will receive an email with a link to confirm your account.
 
-2. **Get the you key**:
-Once your account confirmed you should to the [api key page](https://openedu.tesobe.co.uk/my-api-key) to see your key.  
-Note: The key needs to be created manually by the admin, so you may find an error message.
+2. **Get your key**:
+Once your account is confirmed you should go to the [api key page](https://openedu.tesobe.co.uk/my-api-key) to view your key.
+  
+Note: The key needs to be created manually by us, so contact us if it is not available for you.
 
 3. **Add the key in the header**:
 For the following HTTP request examples you need to set the Authorization header with the value "Developer-key KEY".  
-Example: **Authorization: Developer-key 1af538baa9045a84c0e889f672baf83ff24**
+Example: **Authorization: Developer-key 1af538baa2345a84c0e123f672baf83ff24**
 
 <span id="how-to"></span>
 # How to do queries:
