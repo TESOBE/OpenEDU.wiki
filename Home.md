@@ -106,7 +106,7 @@ URL: [https://openedu.tesobe.co.uk/v0.1/esTypes](https://openedu.tesobe.co.uk/v0
 
 #### Fields in a specific ES TYPE
 
-For the fields of a specific dataset/elasticsearch type, specify the name of the elasticsearch type you want to query.
+For getting the mapping - i.e. the data types (string, integer, double) - of the fields of a specific dataset/elasticsearch type, specify the name of the elasticsearch type in the mapping query.
 
 Verb: GET  
 Header:  
