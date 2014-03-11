@@ -123,7 +123,7 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: [https://openedu.tesobe.co.uk/v0.1/ES_TYPE/mapping/**numeric**](https://openedu.tesobe.co.uk/v0.1/ES_TYPE/mapping/numeric)
+URL: [https://openedu.tesobe.co.uk/v0.1/ES_TYPE_NAME/mapping/**numeric**](https://openedu.tesobe.co.uk/v0.1/ES_TYPE_NAME/mapping/numeric)
 
 
 Note that both, fields used in the query parameter and fields used in the stats parameter, have to be in this elasticsearch type.  
