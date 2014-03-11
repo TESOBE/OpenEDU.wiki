@@ -1,6 +1,7 @@
 # Index
 
 * [Introduction](#introduction)
+* [Terms and Conditions](#terms)
 * [Developer Key](#dev-key)
 * [How to do queries](#how-to)
 
@@ -11,6 +12,14 @@ OpenEDU allows you to make statistical queries on the National Pupils Database -
 For data privacy reasons, no row level results will be returned.  
 Only statistical queries are allowed.  
 Queries must select more than 10 rows. If your queries select less than 10 rows, now results will be returned. This is to preserve privacy.
+
+
+<span id="terms"></span>
+# Terms and Conditions of using this API
+
+1) You may *only* use the API to make statistical queries of the data. That is, no record level data about any one student should be returned by the API to your http client. If this does happen, you MUST *delete the data* and inform us (contact AT tesobe DOT com) immediately and privately as this would constitute a bug and a breach of privacy. Any usage of the API will be taken as acceptance of this clause.
+2) You must not share API keys.
+Thanks! 
 
 <span id="dev-key"></span>
 # Developer Key
