@@ -73,7 +73,7 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: [https://openedu.tesobe.co.uk/v0.1/KS4CandInd_2013_KS3_KS2_KS1_Census/search?query=**{"match_all":{}}**&stats=**{"field":"KS4_ENGLISHBONUS"}**](https://openedu.tesobe.co.uk/v0.1/KS4CandInd_2013_KS3_KS2_KS1_Census/search?query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"})
+URL: [https://openedu.tesobe.co.uk/v0.1/ks4_cand_ind_2013_ks3_ks2_ks1_census/search?query=**{"match_all":{}}**&stats=**{"field":"KS4_ENGLISHBONUS"}**](https://openedu.tesobe.co.uk/v0.1/ks4_cand_ind_2013_ks3_ks2_ks1_census/search?query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"})
 
 These parameters can be changed according to the grammatical rules of Elastic Search.
 
@@ -83,7 +83,7 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: [https://openedu.tesobe.co.uk/v0.1/KS4CandInd_2013_KS3_KS2_KS1_Census/search?query={"match":{"KS4_PASS2SCIAAG":1}}&stats={"field":"KS4_B8VAPRED"}](https://openedu.tesobe.co.uk/v0.1/KS4CandInd_2013_KS3_KS2_KS1_Census/search?query={"match":{"KS4_PASS2SCIAAG":1}}&stats={"field":"KS4_B8VAPRED"})
+URL: [https://openedu.tesobe.co.uk/v0.1/ks4_cand_ind_2013_ks3_ks2_ks1_census/search?query={"match":{"KS4_PASS2SCIAAG":1}}&stats={"field":"KS4_B8VAPRED"}](https://openedu.tesobe.co.uk/v0.1/ks4_cand_ind_2013_ks3_ks2_ks1_census/search?query={"match":{"KS4_PASS2SCIAAG":1}}&stats={"field":"KS4_B8VAPRED"})
 
 Searching for the denormalized fields, added for better readability, gives back the same results:
 
@@ -91,24 +91,15 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: [https://openedu.tesobe.co.uk/v0.1/KS4CandInd_2013_KS3_KS2_KS1_Census/search?query={"match":{"**KS4_PASS2SCIAAG_$\_DENORM**":"Yes"}}&stats={"field":"KS4_B8VAPRED"}](https://openedu.tesobe.co.uk/v0.1/KS4CandInd_2013_KS3_KS2_KS1_Census/search?query={"match":{"KS4_PASS2SCIAAG_$_DENORM":"Yes"}}&stats={"field":"KS4_B8VAPRED"})
+URL: [https://openedu.tesobe.co.uk/v0.1/ks4_cand_ind_2013_ks3_ks2_ks1_census/search?query={"match":{"**KS4_PASS2SCIAAG_$\_DENORM**":"Yes"}}&stats={"field":"KS4_B8VAPRED"}](https://openedu.tesobe.co.uk/v0.1/ks4_cand_ind_2013_ks3_ks2_ks1_census/search?query={"match":{"KS4_PASS2SCIAAG_$_DENORM":"Yes"}}&stats={"field":"KS4_B8VAPRED"})
 
 That is, for a field X that is populated with a coded value e.g. "E" we have added a field X_$\_DENORM which contains the denormalised value "Excellent".
 
 The denormalized values can be found in the CodeTable of the structure query.
 
 #### Helpful queries:
-On our index we have different ES types. When you do queries, you can either query over the entire index, or just over all the data in one elasticsearch type.
 
-Here are the elastic search types (ES_TYPE_NAME) currently available:
-
-* KS1_2013_Census
-* KS2CandInd_2013_KS1_Census
-* KS3TA_2013_KS2_KS1_Census
-* KS4CandInd_2013_KS3_KS2_KS1_Census
-* KS5CandInd_2013_KS4_KS3_KS2_KS1_Census
-
-For an up to date list, you can do the following API call:
+For an up to date list of the elastic search types (ES_TYPE_NAME) available, you can do the following API call:
 
 Verb: GET  
 Header:  
