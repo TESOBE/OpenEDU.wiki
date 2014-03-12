@@ -9,6 +9,8 @@ OAuth end points:
 
 request token: POST /oauth/initiate (plus OAuth header)
 
+For more detailed information about the OAuth work flow please see https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server
+
 ## User Login
 
 GET /oauth/authorize?oauth_token=TOKEN
