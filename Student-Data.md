@@ -12,6 +12,7 @@ request token: POST /oauth/initiate (plus OAuth header)
 user login:GET /oauth/authorize?oauth_token=TOKEN
 
 Some dummy users are provided for testing:
+
 	student-id: user-i (with i from 1 to 99)
 	password: 123456789
 
