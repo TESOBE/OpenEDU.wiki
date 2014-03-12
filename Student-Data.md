@@ -9,6 +9,8 @@ OAuth end points:
 
 request token: POST /oauth/initiate (plus OAuth header)
 
+## User Login
+
 user login:GET /oauth/authorize?oauth_token=TOKEN
 
 Some dummy users are provided for testing:
