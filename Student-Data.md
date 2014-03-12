@@ -1,5 +1,3 @@
-# Student data
-
 Student level data requires OAuth and all data is encrypted even when returned.
 
 ## OAuth
