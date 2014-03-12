@@ -99,7 +99,7 @@ The denormalized values can be found in the CodeTable of the structure query.
 
 #### Helpful queries:
 
-For an up to date list of the elastic search types (ES_TYPE_NAME) available, you can do the following API call:
+For an up to date list of the elastic search types (ES_TYPE) available, you can do the following API call:
 
 Verb: GET  
 Header:  
@@ -116,7 +116,7 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: [https://openedu.tesobe.co.uk/v0.1/ES_TYPE_NAME/**mapping**](https://openedu.tesobe.co.uk/v0.1/ES_TYPE_NAME/mappings)
+URL: [https://openedu.tesobe.co.uk/v0.1/ES_TYPE/**mapping**](https://openedu.tesobe.co.uk/v0.1/ES_TYPE/mappings)
 
 #### Numeric Fields
 
@@ -127,7 +127,7 @@ Verb: GET
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
-URL: [https://openedu.tesobe.co.uk/v0.1/ES_TYPE_NAME/mapping/**numeric**](https://openedu.tesobe.co.uk/v0.1/ES_TYPE_NAME/mapping/numeric)
+URL: [https://openedu.tesobe.co.uk/v0.1/ES_TYPE/mapping/**numeric**](https://openedu.tesobe.co.uk/v0.1/ES_TYPE/mapping/numeric)
 
 
 Note that both, fields used in the query parameter and fields used in the stats parameter, have to be in this elasticsearch type.  
