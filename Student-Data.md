@@ -1,4 +1,4 @@
-Student level data requires OAuth and all data is encrypted even when returned.
+Student level data requires OAuth and encrypted data is returned by the API.
 
 ## OAuth
 
