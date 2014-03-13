@@ -26,3 +26,6 @@ access token: POST /oauth/token (plus OAuth header)
 GET /studentdata
 
 DELETE /studentdata 
+
+## Decryption of Student Data
+See https://github.com/TESOBE/OpenEDU/wiki/Decryption-of-Student-Data
