@@ -1,8 +1,8 @@
-
 * [Introduction](#introduction)
 * [Terms and Conditions](#terms)
 * [Developer Key](#dev-key)
 * [How to do queries](#how-to)
+* [Examples](#examples)
 
 <span id="introduction"></span>
 # Introduction
@@ -167,3 +167,21 @@ The NPDAlias references the field name for the queries.
         {
         ...
     ]
+
+
+# Examples
+
+## Python with the requests library
+
+```
+import requests
+
+url = 'https://openedu.tesobe.co.uk/v0.1/esTypes'
+api_key = "<API_KEY>"
+
+r = requests.get(url, headers={"Authorization": "Developer-key {}".format(api_key)})
+
+print r.status_code
+print r.content
+```
+
