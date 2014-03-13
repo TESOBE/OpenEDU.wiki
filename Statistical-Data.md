@@ -1,4 +1,3 @@
-# Index
 
 * [Introduction](#introduction)
 * [Terms and Conditions](#terms)
