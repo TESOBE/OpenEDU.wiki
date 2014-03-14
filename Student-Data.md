@@ -4,9 +4,11 @@ Using this API a student (or someone who knows student ID and password) can retr
 
 The data returned is encrypted and must be unlocked using the unlock code (see examples below).
 
+If you want to skip the OAuth / decryption steps in your hack you can use the dummy json record linked at the bottom of the page.
+
 Once the student / guardian has retrieved the data, the application can make a call to delete the data. (but then obviously it won't be available to other applications.)
 
-The data on this server is currently dummy data (randomly created) and may contain inconsistencies! (e.g. mismatched dates / years etc.) But it serves to show the structure. It is also missing some fields that will be available for real data e.g. last name, fore names, DOB, Postcode.
+The data on this server is currently dummy data and may contain inconsistencies! (e.g. mismatched dates / years etc.) But it serves to show the structure. It is also missing some fields that will be available for real data i.e. last name, fore names, DOB, Postcode.
 
 ## OAuth
 
