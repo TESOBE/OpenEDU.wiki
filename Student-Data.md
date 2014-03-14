@@ -96,3 +96,7 @@ DELETE /studentdata
 
 ## Decryption of Student Data
 See https://github.com/TESOBE/OpenEDU/wiki/Decryption-of-Student-Data
+
+## Encrypted and Decrypted example
+To see an example of unencrypted dummy data see: 
+https://github.com/TESOBE/OpenEDU/wiki/Student-Data-Encrypted-Decrypted-Example
