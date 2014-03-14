@@ -3,15 +3,25 @@ Student level data requires OAuth and encrypted data is returned by the API.
 ## OAuth
 
 OAuth version: 1.0a
-baseURL: https://openedu.tesobe.co.uk/
+base URL: https://openedu.tesobe.co.uk/
 
-OAuth end points:
+### OAuth consumer
 
-request token: POST /oauth/initiate (plus OAuth header)
+Some dummy OAuth keys are provided for testing:
+
+**key ; secret**  
+5PI4IFVXT3UJI54DTWQJZYGUGB1F1RUCQ2FRWQ1D **;** LW5D0IFE2UDEZSG2HQWVOVPW1CXHGNLPLJNY0A10  
+0OTSGSRZCGNSBMCCCRQ1AT22V4QZETTBCQ3VOTNE **;** RNHNZHUUIK0BM5OYQI5IR0UTOKEVCQDH4MR2Z4V3  
+2ZJ4WORVHHE5SFW0AICILPUWWLQJCM0NEZF5W4PW **;** 4YO3JL33ZEROJHDLWQMJGIYLUNVIDKVEXBJ3BL2H  
+
+### OAuth end points:
+
+#### request token: 
+POST /oauth/initiate (plus OAuth header)
 
 For more detailed information about the OAuth work flow please see https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server
 
-## User Login
+#### User Login
 
 GET /oauth/authorize?oauth_token=TOKEN
 
@@ -68,7 +78,8 @@ ABCED1009662; PzXLw8cy; EOijbanSI7KVd8VxfgjJjA==
 ABCED567832147; n7r3Eg5b; IjZtjF/PlsUdaatdgxFTPA==
 
 
-access token: POST /oauth/token (plus OAuth header)
+#### access token: 
+POST /oauth/token (plus OAuth header)
 
 ## API end points with the OAuth header:
 GET /studentdata
