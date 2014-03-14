@@ -1,5 +1,13 @@
 Student level data requires OAuth and encrypted data is returned by the API.
 
+Using this API a student (or someone who knows student ID and password) can retrieve their own student data into an application they give permissions to. Authentication is done on the OpenEDU server using OAuth (see below). The App and API calls do not see user credentials. 
+
+The data returned is encrypted and must be unlocked using the unlock code (see examples below).
+
+Once the student / guardian has retrieved the data, the application can make a call to delete the data. (but then obviously it won't be available to other applications.)
+
+The data on this server is currently dummy data (randomly created) and may contain inconsistencies! (e.g. mismatched dates / years etc.) But it serves to show the structure. It is also missing some fields that will be available for real data e.g. last name, fore names, DOB, Postcode.
+
 ## OAuth
 
 OAuth version: 1.0a
