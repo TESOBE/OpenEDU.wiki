@@ -40,12 +40,27 @@ For the following HTTP request examples you need to set the Authorization header
 Example: **Authorization: Developer-key 1af538baa2345a84c0e123f672baf83ff24**
 
 <span id="how-to"></span>
-# How to do queries:
+# How to make queries:
 _For nicer viewing of the JSON markup in a browser, you may like to use a JSON viewer such as [JSONView for Firefox](https://addons.mozilla.org/en-US/firefox/addon/jsonview/)._
+_Or, use a REST client such as Postman for chrome or RESTClient for Firefox_
 
 _Terms:_
 * An elastic search type (ES_TYPE) is a bit like a table. It contains fields that may be searched.  
 In order to make a query, the ES_TYPE has to be specified, and all field used in the query must be part of this type.
+
+# Searchable Types
+
+The types (aka datasets) that contain the data you can query are
+
+* ks1 - Contains key stage 1 and census data
+* ks2 - Contains key stage 2 and some previous data from key stage 1 and census data   
+* ks3 - Contains key stage 2 and some previous data from key stage 1,2 and census data  
+* ks4_cand_ind_2013_ks3_ks2_ks1_census- Contains key stage 2 and some previous data from key stage 1,2,3 and census data  
+* ks5_cand_ind_2013_ks4_ks3_ks2_ks1_census- Contains key stage 2 and some previous data from key stage 1,2,3,4 and census data  
+
+Apologies for the inconsistency. We had some issues loading the data and that is the current state.
+
+
 
 #### Example-query in elasticsearch notation:
 
@@ -105,22 +120,6 @@ Header:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
 URL: [https://openedu.tesobe.co.uk/v0.1/esTypes](https://openedu.tesobe.co.uk/v0.1/esTypes)
-
-Here is the current result:
-
-[
-    "ks3",
-    "ks2",
-    "ks1",
-    "public_structure_index",
-    "ks4_cand_ind_2013_ks3_ks2_ks1_census",
-    "ks5_cand_ind_2013_ks4_ks3_ks2_ks1_census"
-]
-
-Note that ks1,ks2,ks3 have short names but ks4 and ks5 have longer names.
-Apologies for the inconsistency. We had some issues loading the data and that is the current state.
-
-
 
 
 #### Fields in a specific ES TYPE
