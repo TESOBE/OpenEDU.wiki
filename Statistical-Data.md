@@ -52,11 +52,11 @@ In order to make a query, the ES_TYPE has to be specified, and all field used in
 
 The types (aka datasets) that contain the data you can query are
 
-* ks1 - Contains key stage 1 and census data
-* ks2 - Contains key stage 2 and some previous data from key stage 1 and census data   
-* ks3 - Contains key stage 2 and some previous data from key stage 1,2 and census data  
-* ks4_cand_ind_2013_ks3_ks2_ks1_census- Contains key stage 2 and some previous data from key stage 1,2,3 and census data  
-* ks5_cand_ind_2013_ks4_ks3_ks2_ks1_census- Contains key stage 2 and some previous data from key stage 1,2,3,4 and census data  
+* ks1 - Key stage 1 and census data
+* ks2 - Key stage 2 and some previous data from key stage 1 and census data   
+* ks3 - Key stage 3 and some previous data from key stage 1,2 and census data  
+* ks4_cand_ind_2013_ks3_ks2_ks1_census- Key stage 4 and some previous data from key stage 1,2,3 and census data  
+* ks5_cand_ind_2013_ks4_ks3_ks2_ks1_census- Key stage 5 and some previous data from key stage 1,2,3,4 and census data  
 
 Apologies for the inconsistency. We had some issues loading the data and that is the current state.
 
