@@ -27,7 +27,7 @@ GET /oauth/authorize?oauth_token=TOKEN
 
 Some dummy users are provided for testing:
 
-**Username           Password        Unlock code **
+**Username;           Password;        Unlockcode; **
 
 ABCED116647369; 1f7VUurc; 1qrMtOmeFCRZ9VXJZILdyg==
 
