@@ -106,6 +106,22 @@ Header:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
 URL: [https://openedu.tesobe.co.uk/v0.1/esTypes](https://openedu.tesobe.co.uk/v0.1/esTypes)
 
+Here is the current result:
+
+[
+    "ks3",
+    "ks2",
+    "ks1",
+    "public_structure_index",
+    "ks4_cand_ind_2013_ks3_ks2_ks1_census",
+    "ks5_cand_ind_2013_ks4_ks3_ks2_ks1_census"
+]
+
+Note that ks1,ks2,ks3 have short names but ks4 and ks5 have longer names.
+Apologies for the inconsistency. We had some issues loading the data and that is the current state.
+
+
+
 
 #### Fields in a specific ES TYPE
 
