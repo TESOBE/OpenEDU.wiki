@@ -17,8 +17,56 @@ GET /oauth/authorize?oauth_token=TOKEN
 
 Some dummy users are provided for testing:
 
-	student-id: user-i (with i from 1 to 99)
-	password: 123456789
+Username        Password   Unlock code 
+
+ABCED116647369; 1f7VUurc; 1qrMtOmeFCRZ9VXJZILdyg==
+
+ABCED211198479; Gq8rjIoj; dIHCWtDCLJqTFUv6+B+dAA==
+
+ABCED992205564; gqDUqQgp; UOc4fTPDFWIIklK02DIERQ==
+
+ABCED95685438; Y97bOslA; l+TVXLwXiUFibqxENvgCNA==
+
+ABCED932604987; mgGINwNq; HdwbkVlwb7SLsTfAiJXBeA==
+
+ABCED544378999; IoYX7YqP; LasoA15M5MqyzlJALc/ltg==
+
+ABCED71810919; 75K9PZnS; 4W9HaxeVtUHpkvollZ+aOA==
+
+ABCED465168085; X3lH28zR; vMjj0Y6EY3FajcmByzYsfQ==
+
+ABCED438692162; 1n8h7DJj; 6rsTU6XLDgp7mqo720cung==
+
+ABCED817304509; LHCR5jMp; UqmofyHpU4DwwTv8uN6sDQ==
+
+ABCED401127055; 6T3bufTS; lAxkt0g2UKdjavkS7WNAMQ==
+
+ABCED912518097; senMRS3D; X8bnWZO+fgywBwqmSeMxSQ==
+
+ABCED970754448; WT73e5uX; OKk49sM1xcWW5TXrrCCHqg==
+
+ABCED843676087; p8tVTPVv; rcvaZHpnR0/P4NgF+fqBDg==
+
+ABCED817265476; v2BaXi9F; 3EOOYJ2LtaAVXRqmXlP0+A==
+
+ABCED761799292; VJPJzJKT; dkEvbHsB4lacl/uSM4xVyw==
+
+ABCED81520861; G4pgJCZj; mLG3fJ3Byjr11F0UxMPUfw==
+
+ABCED969303099; RSgklqaO; sB0PVAn9VJy3gTLwkHooLA==
+
+ABCED334056220; 1QW3rIqN; r/mLCiPoQefU9gBmW8ghlg==
+
+ABCED48831343; WI1Y2Jmv; dV4MAVpwmAYcYM+CslXKYA==
+
+ABCED272815688; ZMLEGYRj; 4Ngv/bWH+2qa0DM8MgacTg==
+
+ABCED494328897; iGpnJeMs; ySci/6k7Bq/5GrYGaIlG9g==
+
+ABCED1009662; PzXLw8cy; EOijbanSI7KVd8VxfgjJjA==
+
+ABCED567832147; n7r3Eg5b; IjZtjF/PlsUdaatdgxFTPA==
+
 
 access token: POST /oauth/token (plus OAuth header)
 
