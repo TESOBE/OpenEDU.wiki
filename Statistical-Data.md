@@ -184,7 +184,8 @@ If the field used in the query parameter is not part of the searched type, the q
 
 #### Fields details:
 Want to know what all the field names mean?
-To get details information of the fields in this database use the following "meta" API call:  
+
+To get a list of fields in the database, field descriptions and types use the following "meta" API call:  
 
 Verb: GET  
 Header:  
