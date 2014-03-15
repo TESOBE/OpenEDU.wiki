@@ -193,13 +193,7 @@ Header:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
 URL: [https://openedu.tesobe.co.uk/v0.1/structure](https://openedu.tesobe.co.uk/v0.1/structure)
 
-will give back the structure of all the fields.  
-The NPDAlias is the field name used for the queries.
-
-Where possible, the CodeTable gives a mapping of codes and human meanings e.g. "A" : "Absent"
-
-On a related note, where possible, denomalised fields have been added to the indexes so you can make more human readable queries e.g. if KS5_GA_LATIN = "A" then you could also search for KS5_GA_LATIN_$_DENORM = "Absent" 
-
+will give back the structure of all the fields. 
 
     [
         {
@@ -222,6 +216,12 @@ On a related note, where possible, denomalised fields have been added to the ind
         {
         ...
     ]
+
+The NPDAlias is the field name used for the queries.
+
+Where possible, the CodeTable gives a mapping of codes and human meanings e.g. "A" : "Absent"
+
+On a related note, where possible, denomalised fields have been added to the indexes so you can make more human readable queries e.g. if KS5_GA_LATIN = "A" then you could also search for KS5_GA_LATIN_$_DENORM = "Absent" (see above for a denorm example)
 
 
 # Examples
