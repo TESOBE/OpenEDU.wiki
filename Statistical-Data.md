@@ -93,11 +93,16 @@ These parameters can be changed according to the grammatical rules of Elastic Se
 
 #### Query examples:
 
+#### 1
+
 Verb: GET  
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
 URL: [https://openedu.tesobe.co.uk/v0.1/ks4_cand_ind_2013_ks3_ks2_ks1_census/search?query={"match":{"KS4_PASS2SCIAAG":1}}&stats={"field":"KS4_B8VAPRED"}](https://openedu.tesobe.co.uk/v0.1/ks4_cand_ind_2013_ks3_ks2_ks1_census/search?query={"match":{"KS4_PASS2SCIAAG":1}}&stats={"field":"KS4_B8VAPRED"})
+
+
+#### 2
 
 Searching for the denormalized fields, added for better readability, gives back the same results:
 
@@ -110,6 +115,34 @@ URL: [https://openedu.tesobe.co.uk/v0.1/ks4_cand_ind_2013_ks3_ks2_ks1_census/sea
 That is, for a field X that is populated with a coded value e.g. "E" we have added a field X_$\_DENORM which contains the denormalised value "Excellent".
 
 The denormalized values can be found in the CodeTable of the structure query.
+
+#### 3
+
+To find the count of all those who got grade 1 in key stage 1 maths use this:
+
+Verb: GET  
+Header:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY 
+URL: https://openedu.tesobe.co.uk/v0.1/ks1/search?query={"match":{"KS1_MATHS":"1"}}&stats={"field":"KS1_LEVLMAT"}
+
+Note that KS1_MATHS contains a grade e.g. 1 but also "A" for Absent therefore we have to use any numeric field (KS1_LEVLMAT in this case) for the stats part.
+
+Returns:
+
+{
+_type: "statistical"
+count: 41276
+total: 41276
+min: 1
+max: 1
+mean: 1
+sum_of_squares: 41276
+variance: 0
+std_deviation: 0
+} 
+
+
 
 #### Helpful queries:
 
