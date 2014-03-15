@@ -183,7 +183,8 @@ If the field used in the stats parameter is not part of the searched type, this 
 If the field used in the query parameter is not part of the searched type, the query will give back 0 results.
 
 #### Fields details:
-To give detail information of the fields in this database.  
+Want to know what all the field names mean?
+To get details information of the fields in this database use the following "meta" API call:  
 
 Verb: GET  
 Header:  
@@ -192,7 +193,7 @@ Header:
 URL: [https://openedu.tesobe.co.uk/v0.1/structure](https://openedu.tesobe.co.uk/v0.1/structure)
 
 will give back the structure of all the fields.  
-The NPDAlias references the field name for the queries.
+The NPDAlias is the field name used for the queries.
 
 
     [
