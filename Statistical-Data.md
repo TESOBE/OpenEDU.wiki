@@ -123,7 +123,8 @@ To find the count of all those who got grade 1 in key stage 1 maths use this:
 Verb: GET  
 Header:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY
+ 
 URL: https://openedu.tesobe.co.uk/v0.1/ks1/search?query={"match":{"KS1_MATHS":"1"}}&stats={"field":"KS1_LEVLMAT"}
 
 Note that KS1_MATHS contains a grade e.g. 1 but also "A" for Absent therefore we have to use any numeric field (KS1_LEVLMAT in this case) for the stats part.
