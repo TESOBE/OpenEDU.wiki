@@ -134,7 +134,7 @@ Note that KS1_MATHS contains a grade e.g. 1 but also "A" for Absent therefore we
 Returns:
 
 {
-_type: "statistical"
+\_type: "statistical"
 count: 41276
 total: 41276
 min: 1
@@ -162,7 +162,7 @@ URL: https://openedu.tesobe.co.uk/v0.1/ks1/search?query={"bool":{"must":[{"match
 Returns:
 
 {
-_type: "statistical"
+\_type: "statistical"
 count: 41276
 total: 41276
 min: 1
@@ -171,7 +171,7 @@ mean: 1
 sum_of_squares: 41276
 variance: 0
 std_deviation: 0
-}  
+}
 
 
 #### 5
@@ -190,7 +190,7 @@ URL: https://openedu.tesobe.co.uk/v0.1/ks1/search?query={"filtered":{"query":{"m
 Returns:
 
 {
-_type: "statistical"
+\_type: "statistical"
 count: 41276
 total: 41276
 min: 1
