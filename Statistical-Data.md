@@ -89,7 +89,9 @@ Header:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY  
 URL: [https://openedu.tesobe.co.uk/v0.1/ks4_cand_ind_2013_ks3_ks2_ks1_census/search?query=**{"match_all":{}}**&stats=**{"field":"KS4_ENGLISHBONUS"}**](https://openedu.tesobe.co.uk/v0.1/ks4_cand_ind_2013_ks3_ks2_ks1_census/search?query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"})
 
-These parameters can be changed according to the grammatical rules of Elastic Search.
+These parameters can be changed according to the grammatical rules of Elastic Search.  
+Note that all the fields are analyzed, therefore it is not possible to use the term filters or term queries.  
+
 
 #### Query examples:
 
@@ -143,6 +145,61 @@ variance: 0
 std_deviation: 0
 } 
 
+
+#### 4
+
+To find the count of all those who got grade 1 in key stage 1 maths of the School Year 2012/2013, you can use a [bool query](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/query-dsl-bool-query.html):
+
+Verb: GET  
+Header:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY
+ 
+URL: https://openedu.tesobe.co.uk/v0.1/ks1/search?query={"bool":{"must":[{"match":{"KS1_ACADYR":"2012/2013"}},{"match":{"KS1_MATHS":"1"}}]}}&stats={"field":"KS1_LEVLMAT"}
+
+
+
+Returns:
+
+{
+_type: "statistical"
+count: 41276
+total: 41276
+min: 1
+max: 1
+mean: 1
+sum_of_squares: 41276
+variance: 0
+std_deviation: 0
+}  
+
+
+#### 5
+
+The same query as Example 4, using an [and filter](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/query-dsl-and-filter.html):
+
+Verb: GET  
+Header:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content-Type: application/json  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authorization: Developer-key YOUR-API-KEY
+ 
+URL: https://openedu.tesobe.co.uk/v0.1/ks1/search?query={"filtered":{"query":{"match_all":{}},"filter":{"and":[{"query":{"match":{"KS1_ACADYR":"2012/2013"}}},{"query":{"match":{"KS1_MATHS":"1"}}}]}}}&stats={"field":"KS1_LEVLMAT"}
+
+
+
+Returns:
+
+{
+_type: "statistical"
+count: 41276
+total: 41276
+min: 1
+max: 1
+mean: 1
+sum_of_squares: 41276
+variance: 0
+std_deviation: 0
+}
 
 
 #### Helpful queries:
