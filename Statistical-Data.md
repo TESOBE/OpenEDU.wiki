@@ -90,7 +90,7 @@ Header:
 URL: [https://openedu.tesobe.co.uk/v0.1/ks4_cand_ind_2013_ks3_ks2_ks1_census/search?query=**{"match_all":{}}**&stats=**{"field":"KS4_ENGLISHBONUS"}**](https://openedu.tesobe.co.uk/v0.1/ks4_cand_ind_2013_ks3_ks2_ks1_census/search?query={"match_all":{}}&stats={"field":"KS4_ENGLISHBONUS"})
 
 These parameters can be changed according to the grammatical rules of Elastic Search.  
-Note that all the fields are analyzed, therefore it is not possible to use the term filters or term queries.  
+Note that all the fields are analyzed, therefore it is not possible to use term filters or term queries.  
 
 
 #### Query examples:
